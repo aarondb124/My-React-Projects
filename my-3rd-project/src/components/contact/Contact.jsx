@@ -69,7 +69,7 @@ const Contact = () => {
           >
             <ImWhatsapp className='contact_option-icon'/>
             <h4>WhatsApp</h4>
-            <h5>+8801918617195</h5>
+            <h5>+8801319347937</h5>
             <a target="_blank" rel="noreferrer" href="https://api.whatsapp.com/send?phone+8801918617195">Send a message</a>
           </article>
         </div>

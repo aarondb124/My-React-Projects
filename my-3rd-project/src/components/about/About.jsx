@@ -84,7 +84,7 @@ const About = () => {
             </a>
           </div>
           <p>
-          I am a man of ambition. No matter how dififcult the task is, I will try my best to complete it. If I don't know the way to do it, I will find a way to accomplish it. Working hard is my only character. I truly believe in god. By his gress I can manage any dififcult situation.
+          Result-driven Computer Science graduate with hands-on experience in software development, technical client support, and data management. Adept at problem-solving and front-end development and cross-functional communication. Seeking to leverage my technical foundation and professional experience to contribute effectively to organizational growth.
           </p>
           <a href="#contact" className='btn btn-primary'>Let's Talk</a>
         </div>
