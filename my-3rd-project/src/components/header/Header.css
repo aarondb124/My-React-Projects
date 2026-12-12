@@ -1,52 +1,89 @@
 header{
     height: 100vh;
     padding-top: 1rem;
-    overflow: hidden;
     
 }
 
+.header_container {
+    text-align: center;
+    height: 100%;
+    position: relative; 
+}
+
+/*===================INTERACTIVE ROLE SUBTITLE=================*/
+.role_text {
+    cursor: pointer;
+    display: inline-block;
+    padding: 0.2rem 0.75rem;
+    border-radius: 999px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    animation: fadeSlideUp 450ms ease;
+    transition: var(--transition);
+    user-select: none;
+}
+
+.role_text:hover {
+    color: var(--color-primary);
+    background: rgba(255, 255, 255, 0.06);
+}
+
+@keyframes fadeSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/*----------Change Theme-------------------*/
+
+
 .change_theme{
-    align-items: center;
-    font-size: 1rem;
     position: absolute;
-    top: 1.5rem;
-    left: 2.5rem;
-    padding: 1rem;
-    border-radius: 2rem;
-    background-color: var(--color-shadow);
-    width: max-content;
-    display: flex;
+    top: 1.25rem;
+    right: 1.5rem;
+    z-index: 5;
+    display: inline-flex;
+    align-items: center;
     gap: 0.5rem;
-    border: 1px solid var(--color-yellow);
-    color: var(--color-yellow);
+    padding: 0.55rem 0.95rem;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(12px);
+    border: 1px solid var(--color-primary);
+    color: var(--color-primary);
+    font-family: inherit;
+    font-size: 0.85rem;
+    font-weight: 500;
     cursor: pointer;
     transition: var(--transition);
     
 }
 
 .change_theme:hover{
-    color: var(--color-yellow);
-    box-shadow:1rem 2rem 5rem  var(--color-shadow);
+    background: var(--color-primary);
+    color: var(--color-bg);
+    transform: translateY(-2px);
+    
 }
 
 
 .change_theme:active{
-    color: var(--color-yellow);
-    box-shadow:none;
+    transform: scale(0.96);
 }
 
-
-
-
-.header_container {
-    text-align: center;
-    height: 100%;
-    position: relative;
-    
-    
+.theme_icon {
+    display: inline-flex;
+    transition: transform 350ms ease;
 }
 
-
+.change_theme:hover .theme_icon {
+    transform: rotate(20deg) scale(1.1);
+}
 
 /*===================CTA=================*/
 .cta{
@@ -67,6 +104,15 @@ header{
     position: absolute;
     left: 2.5rem;
     bottom: 3rem;
+}
+
+.header_socials a {
+    font-size: 1.15rem;
+    transition: var(--transition);
+}
+
+.header_socials a:hover {
+    transform: translateY(-3px) scale(1.1);
 }
 
 .header_socials::after{
@@ -99,7 +145,8 @@ header{
 }
 
 .me:hover {
-    box-shadow:1rem 2rem 5rem  var(--color-shadow);
+    transform: translateX(-50%) translateY(-6px);
+    box-shadow: 0 18px 40px var(--color-shadow);
 }
 
 .scroll{
@@ -117,7 +164,7 @@ header{
 
 
 @media screen and (max-width: 1024px){
-    Header{
+    header{
         height: 68vh;
     }
     .header_socials, .scroll{
@@ -127,25 +174,16 @@ header{
 /*========================MEDIA QUERIES (SMALL DEVICES)=============*/
 
 
-@media screen and (max-width: 600px){
-  
-
-
-     .header_socials, .scroll{
-        display: none;
-     }
-
-     .change_theme {
-        font-size: 1rem;
-        position: absolute;
-        top: 0.5rem;
-        left: 7rem;
-        padding: 0.5rem ;
+@media screen and (max-width: 600px) {
+    .change_theme {
+        top: 0.85rem;
+        right: 0.85rem;
+        left: auto;
+        padding: 0.6rem;
         border-radius: 50%;
-        justify-content: center;
-     }
-     .change_theme span {
-        display: none;
-     }
+    }
 
+    .theme_label {
+        display: none;
+    }
 }
