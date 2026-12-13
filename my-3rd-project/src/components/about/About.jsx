@@ -13,7 +13,11 @@ import 'aos/dist/aos.css';
 const About = () => {
  
   useEffect(() => {
-    AOS.init();
+    AOS.init({
+      duration: 700,
+      once: true,
+      offset: 120,
+    });
   }, [])
 
 
@@ -61,7 +65,7 @@ const About = () => {
             className='about_card'
             data-aos="fade-left"
             data-aos-duration="800"
-            data-aos-offset="400"
+            
             data-aos-easing="ease-in-sine"
             
             >
@@ -75,7 +79,6 @@ const About = () => {
             className='about_card'
             data-aos="fade-left"
             data-aos-duration="900"
-            data-aos-offset="400"
             data-aos-easing="ease-in-sine"
             >
                   < VscFolderActive className='about_icon' />
@@ -84,7 +87,11 @@ const About = () => {
             </a>
           </div>
           <p>
-          Result-driven Computer Science graduate with hands-on experience in software development, technical client support, and data management. Adept at problem-solving and front-end development and cross-functional communication. Seeking to leverage my technical foundation and professional experience to contribute effectively to organizational growth.
+          Result-driven <span className="about_highlight">Computer Science graduate</span> with hands-on experience in{" "}
+          <span className="about_highlight">software development</span>, technical client support, and data management. Adept at
+          problem-solving, <span className="about_highlight">front-end development</span>, and cross-functional communication.
+          Seeking to leverage my technical foundation and professional experience to contribute effectively to organizational
+          growth.
           </p>
           <a href="#contact" className='btn btn-primary'>Let's Talk</a>
         </div>
@@ -93,4 +100,4 @@ const About = () => {
   )
 }
 
-export default About
+export default About;

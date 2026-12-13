@@ -7,7 +7,6 @@
 
 .about_me{
     width: 100%;
-    
     aspect-ratio: 1/1;
     border-radius: 2rem;
     background: linear-gradient(
@@ -18,7 +17,11 @@
     );
     display: grid;
     place-items: center;
-    
+    transition: var(--transition);
+}
+
+.about_me:hover {
+    transform: translateY(-6px);
 }
 
 .about_me-image{
@@ -47,20 +50,26 @@
     padding: 2rem;
     text-align: center;
     transition: var(--transition);
+    cursor: pointer;
 }
 
 
 .about_card:hover{
     background: transparent;
     border-color: var(--color-primary-variant);
-    cursor: default;
-    box-shadow:1rem 2rem 5rem  var(--color-shadow);
+    transform: translateY(-5px);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.35);
+}
+
+.about_card:hover .about_icon {
+    transform: scale(1.15);
 }
 
 .about_icon{
     color: var(--color-primary);
     font-size: 1.4rem;
     margin-bottom: 1rem;
+    transition: var(--transition);
 }
 
 .about_card h5{
@@ -75,7 +84,26 @@
 
 .about_content p {
     margin: 2rem 0 2.6rem;
-    color: var(--color-light);
+    padding: 1.25rem 1.5rem;
+    color: var(--color-white);
+    font-size: 0.96rem;
+    line-height: 1.85;
+    max-width: 62ch;
+    background: rgba(255, 255, 255, 0.04);
+    border-left: 3px solid var(--color-primary);
+    border-radius: 0 0.9rem 0.9rem 0;
+    transition: var(--transition);
+}
+
+.about_content p:hover {
+    background: rgba(255, 255, 255, 0.07);
+    border-left-color: var(--color-primary-variant);
+    transform: translateX(4px);
+}
+
+.about_highlight {
+    color: var(--color-primary);
+    font-weight: 500;
 }
 
 /*========================MEDIA QUERIES (SMALL DEVICES)=============*/
@@ -91,8 +119,9 @@
     width: 60%;
     margin: 2rem auto 6rem;
  }
- .about_content p{
-    margin: 1rem 0 1.5rem;
+ .about_content p {
+    margin: 1.5rem auto 2rem;
+    padding: 1.1rem 1.25rem;
  }
 
 }
@@ -118,6 +147,17 @@
     }
 
     .about_content p {
-        margin: 1.5rem 0;
+    margin: 1.5rem 0 1.8rem;
+    padding: 1rem 1.1rem;
+    font-size: 0.9rem;
+    line-height: 1.75;
+    text-align: left;
+    border-left: none;
+    border-top: 3px solid var(--color-primary);
+    border-radius: 0 0 0.85rem 0.85rem;
+}
+
+    .about_content p:hover {
+        transform: none;
     }
 }
