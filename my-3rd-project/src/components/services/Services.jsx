@@ -31,17 +31,17 @@ const Services = () => {
 
             <li>
               < BsCheckLg className='service_list-icon'/>
-              <p>Letter writting both english and bangla.</p>
+              <p>Letter writing in English and Bangla</p>
             </li>
             
             <li>
               < BsCheckLg className='service_list-icon'/>
-              <p>Creating visiting Cards.</p>
+              <p>Creating visiting cards.</p>
             </li>
             
             <li>
               < BsCheckLg className='service_list-icon'/>
-              <p>Creating Excel user interctive charts.</p>
+              <p>Interactive Excel charts & dashboards.</p>
             </li>
             
             <li>
@@ -74,7 +74,7 @@ const Services = () => {
 
             <li>
               < BsCheckLg className='service_list-icon'/>
-              <p>Disigning a fully functional website.</p>
+              <p>Designing functional, responsive websites.</p>
             </li>
 
             <li>
@@ -121,7 +121,7 @@ const Services = () => {
 
             <li>
               < BsCheckLg className='service_list-icon'/>
-              <p>Home or Office wirring and circuit.</p>
+              <p>Home or office wiring & basic circuits.</p>
             </li>
 
             <li>
@@ -137,11 +137,6 @@ const Services = () => {
             <li>
               < BsCheckLg className='service_list-icon'/>
               <p>Customer service.</p>
-            </li>
-            
-            <li>
-              < BsCheckLg className='service_list-icon'/>
-              <p>Basic cooking.</p>
             </li>
             
           </ul>

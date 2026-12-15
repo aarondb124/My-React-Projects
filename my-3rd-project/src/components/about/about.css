@@ -130,7 +130,7 @@
 
 @media screen and (max-width: 600px){
     #about{
-        margin-top: 16rem;
+        padding-top: 2rem;
     }
     .about_me{
       

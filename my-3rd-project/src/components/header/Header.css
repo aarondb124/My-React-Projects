@@ -1,6 +1,7 @@
 header{
-    height: 100vh;
-    padding-top: 1rem;
+    min-height: 100vh;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
     
 }
 
@@ -125,27 +126,18 @@ header{
 
 /*===================ME=================*/
 .me{
-    display: flex;
-    flex-wrap: wrap;
-    background: linear-gradient(var(--color-primary),transparent);
+    background: linear-gradient(var(--color-primary), transparent);
     width: 22rem;
     height: 25rem;
-    position: absolute;
-    left: 50%;
-    margin-top: 1rem;
+    margin: 2.5rem auto 0;
     border-radius: 12rem 12rem 2rem 2rem;
     overflow: hidden;
-    padding: 0rem 0rem 1rem 0rem;
-    transform: translateX(-50%);
+    padding: 0 0 1rem 0;
     transition: var(--transition);
-    -webkit-border-radius: 12rem 12rem 2rem 2rem;
-    -moz-border-radius: 12rem 12rem 2rem 2rem;
-    -ms-border-radius: 12rem 12rem 2rem 2rem;
-    -o-border-radius: 12rem 12rem 2rem 2rem;
 }
 
 .me:hover {
-    transform: translateX(-50%) translateY(-6px);
+    transform: translateY(-6px);
     box-shadow: 0 18px 40px var(--color-shadow);
 }
 
@@ -165,16 +157,32 @@ header{
 
 @media screen and (max-width: 1024px){
     header{
-        height: 68vh;
+        height: auto;
+        min-height: 100vh;
     }
-    .header_socials, .scroll{
+
+    .header_socials,
+    .scroll {
         display: none;
-}
+    }
 }
 /*========================MEDIA QUERIES (SMALL DEVICES)=============*/
 
 
 @media screen and (max-width: 600px) {
+    header {
+        height: auto;
+        min-height: auto;
+        padding-bottom: 2rem;
+    }
+
+    .me {
+        width: 16rem;
+        height: 19rem;
+        margin-top: 2rem;
+    }
+
+
     .change_theme {
         top: 0.85rem;
         right: 0.85rem;
@@ -185,5 +193,10 @@ header{
 
     .theme_label {
         display: none;
+    }
+
+    .header_socials,
+    .scroll {
+    display: none;
     }
 }

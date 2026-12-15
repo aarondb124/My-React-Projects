@@ -15,10 +15,10 @@
 }
 
 .service:hover{
-    background: transparent;
-    border-color: var(--color-primary-variant);
-    cursor: default;
-    box-shadow:1rem 2rem 5rem  var(--color-shadow);
+    background: rgba(255, 255, 255, 0.03);
+    border-color: var(--color-primary);
+    transform: translateY(-6px);
+    box-shadow: 0 16px 34px rgba(0, 0, 0, 0.35);
 }
 
 .service_head {
@@ -40,16 +40,30 @@
 
 .service_list li {
     display: flex;
-    gap: 1rem;
-    margin-bottom: 0.8rem;
+    align-items: flex-start;
+    gap: 0.85rem;
+    margin-bottom: 0.85rem;
+    padding: 0.35rem 0.5rem;
+    border-radius: 0.5rem;
+    transition: var(--transition);
+}
+
+.service_list li:hover{
+    background: rgba(255, 255, 255, 0.05);
+    transform: translateX(4px);
 }
 
 .service_list-icon {
     color: var(--color-primary);
-    font-weight: 500;
-    font:bold;
-    margin-top: 3px;
+    font-size: 1rem;
+    margin-top: 0.25rem;
+    flex-shrink: 0;
+    transition: var(--transition);
     
+}
+
+.service_list li:hover .service_list-icon {
+    transform: scale(1.2);
 }
 
 .service_list p {

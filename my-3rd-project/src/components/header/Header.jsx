@@ -3,11 +3,11 @@ import { useEffect } from "react";
 import { useState } from "react";
 import "./Header.css";
 import CTA from "./CTA";
-import Me from "../../assets/pp.png";
+import Me from "../../assets/aarondb124.jpeg";
 import HeaderSocials from "./HeaderSocials";
 import { FaCloudMoon } from "react-icons/fa";
 import { FaSun } from "react-icons/fa";
-import { use } from "react";
+
 
 /** Header component for displaying the hero section */
 const Header = () => {
