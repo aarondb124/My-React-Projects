@@ -9,8 +9,8 @@ import { IoArrowBackCircleSharp } from "react-icons/io5";
 const Swiper = () => {
   const [active, setActive] = useState("Portfolio");
 
-  const name = active === "Portfolio" ? "Wanna See My Works" : "Let,s Play";
-  const What = active === "Portfolio" ? "Porjects" : "Snake Game";
+  const name = active === "Portfolio" ? "Wanna See My Works" : "Let's Play";
+  const What = active === "Portfolio" ? "Projects" : "Snake Game";
 
   return (
     <section id="swiper" className='swiperr'>
@@ -18,27 +18,24 @@ const Swiper = () => {
       <h2>
         <a href="#portfolio">&lt;{What}&#47;&gt;</a>
       </h2>
-      <div className="pagination">
+      
+      <div className="swiper_tabs" role="tablist" aria-label="Projects and Games Switcher">
         <button
-          className="btn btn-primary ctaa-snake"
-          onClick={() => {
-            setActive("snakegame");
-          }}
+          type="button"
+          className={`tab_btn ${active === "Portfolio" ? "active" : ""}`}
+          onClick={() => setActive("Portfolio")}
         >
-          <span className="tooltiptext">Snake Game</span>
-          <GiSnake />
+          <IoArrowBackCircleSharp className="tab_icon" />
+          <span>Projects</span>
         </button>
 
         <button
-          className="btn btn-primary cta-back"
-          onClick={() => {
-            setActive("Portfolio")
-            
-            ;
-          }}
+          type="button"
+          className={`tab_btn ${active === "snakegame" ? "active" : ""}`}
+          onClick={() => setActive("snakegame")}
         >
-          <span className="tooltiptext">Snake Game</span>
-          <IoArrowBackCircleSharp />
+          <GiSnake className="tab_icon" />
+          <span>Snake Game</span>
         </button>
       </div>
 

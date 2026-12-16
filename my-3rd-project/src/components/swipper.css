@@ -1,91 +1,59 @@
-#swiper{
+#swiper {
     margin-top: 6rem;
 }
-#swiper h2{
-    margin: 0%;
-}
-  
-  /* Tooltip text */
-  .ctaa-snake .tooltiptext {
-    font-size: 1rem;
-    visibility: hidden;
-    display: flexbox;
-    width: 120px;
-    background-color: black;
-    color: #fff;
-    text-align: center;
-    padding: 5px 0;
-    border-radius: 6px;
-   
-    /* Position the tooltip text - see examples below! */
-    position: absolute;
-    top: 3.2rem;
-    left: -2.5rem;
-    z-index: 1;
-  }
-  
-  /* Show the tooltip text when you mouse over the tooltip container */
-  .ctaa-snake:hover .tooltiptext {
-    visibility: visible;
-  }
 
-.ctaa-snake{
+#swiper h2 {
+    margin-bottom: 1.5rem;
+}
+
+.swiper_tabs {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.4rem;
+    margin: 0 auto 1.25rem;
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 999px;
     position: relative;
-    display: flex;
-    gap: 1.2rem;
-    
-    border-radius: 50%;
-    -webkit-border-radius: 50%;
-    -moz-border-radius: 50%;
-    -ms-border-radius: 50%;
-    -o-border-radius: 50%;
-    padding: 0.5rem;
-    font-size: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
 }
 
- /* Tooltip text */
- .cta-back .tooltiptext {
-  font-size: 1rem;
-  visibility: hidden;
-  display: flexbox;
-  width: 120px;
-  background-color: black;
-  color: #fff;
-  text-align: center;
-  padding: 5px 0;
-  border-radius: 6px;
- 
-  /* Position the tooltip text - see examples below! */
-  position: absolute;
-  top: 3.2rem;
-  left: -2.5rem;
-  z-index: 1;
+.tab_btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.6rem 1.25rem;  
+    border-radius: 999px;
+    background: transparent;
+    color: var(--color-white);
+    font-family: inherit;
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: var(--transition);
 }
 
-/* Show the tooltip text when you mouse over the tooltip container */
-.cta-back:hover .tooltiptext {
-  visibility: visible;
+.tab_btn:hover {
+    color: var(--color-primary);
+    background: rgba(255, 255, 255, 0.05);
 }
 
-.pagination{
-  display: flex;
-  gap: 1rem;
-  justify-content: center;
-}
-.cta-back{
-  position: relative;
-  display: flex;
-  gap: 1.2rem;
-  
-  border-radius: 50%;
-  -webkit-border-radius: 50%;
-  -moz-border-radius: 50%;
-  -ms-border-radius: 50%;
-  -o-border-radius: 50%;
-  padding: 0.5rem;
-  font-size: 2rem;
+.tab_btn.active {
+    background: var(--color-primary);
+    color: var(--color-bg);
+    box-shadow: 0 4px 15px rgba(103, 240, 76, 0.35);
 }
 
+.tab_icon {
+    font-size: 1.2rem;
+}
 
-
-
+@media screen and (max-width: 600px) {
+    .tab_btn {
+        padding: 0.5rem 1rem;
+        font-size: 0.85rem;
+    }
+}
